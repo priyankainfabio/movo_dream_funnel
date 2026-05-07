@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f9f4ff;
+}
+
+::selection {
+  background: #d946ef;
+  color: #ffffff;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+img {
+  user-select: none;
+}
+
+@keyframes cinematicZoom {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+.hero-bg {
+  animation: cinematicZoom 18s ease-in-out infinite alternate;
+}
+@keyframes floatCard {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.problem-card {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes guruSlide {
+  0%, 28% {
+    transform: translateX(0%);
+  }
+
+  34%, 62% {
+    transform: translateX(-100%);
+  }
+
+  68%, 94% {
+    transform: translateX(-200%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.guru-slider {
+  animation: guruSlide 12s ease-in-out infinite;
+}
+
+@keyframes guruArrowGlow {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 20px 60px rgba(217, 70, 239, 0.25);
+  }
+
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 25px 80px rgba(217, 70, 239, 0.5);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 20px 60px rgba(217, 70, 239, 0.25);
+  }
+}
+
+.guru-arrow {
+  animation: guruArrowGlow 2.5s ease-in-out infinite;
+}
