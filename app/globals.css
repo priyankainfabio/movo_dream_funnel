@@ -55,7 +55,7 @@ img {
 }
 
 .problem-card {
-  animation: floatCard 6s ease-in-out infinite;
+  animation: floatCard 200s ease-in-out infinite;
 }
 
 @keyframes guruSlide {
@@ -99,4 +99,41 @@ img {
 
 .guru-arrow {
   animation: guruArrowGlow 2.5s ease-in-out infinite;
+}
+
+.experience-marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.experience-track {
+  display: flex;
+  gap: 28px;
+  width: max-content;
+  animation: experienceScroll 1000s linear infinite;
+}
+
+.experience-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes experienceScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
